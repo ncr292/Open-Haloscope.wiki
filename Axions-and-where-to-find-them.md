@@ -1,0 +1,1 @@
+A brief theoretical overview, not too technical, followed by the principles of dark matter detection.
