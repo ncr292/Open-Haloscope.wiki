@@ -1,4 +1,5 @@
 A brief theoretical overview, not too technical, followed by the principles of dark matter detection.
+For a more detailed but yet very accessible introduction, see Doddy's last paper.
 
 ## Axion theory overview
 I'll be honest here, I'm probably copy-pasting parts of my PhD in this page.
