@@ -6,7 +6,9 @@ In case you are searching for information on Axions and Dark Matter you will fin
 The wiki does not have a precise order, you can search for what you need, but in case you really want to go through it here is a reasonable order.
 
 #### Table of contents
+
 [[_TOC_]]
+
 1. [About Open Haloscope](About Open Haloscope)
 
 2. [Axions and where to find them](Axions and where to find them)
@@ -20,32 +22,16 @@ The wiki does not have a precise order, you can search for what you need, but in
 6. [Improvements and perspectives](Improvements and perspectives)
 
 ## About Open Haloscope
+The project.
 
 ## Axions and where to find them
+Lightweight introduction on axions and axion searches.
 
 ## Building instructions
+Instructions for assembling and turning on the haloscope.
 
 ## Data analysis
-
-## Data analysis
+How to acquire and process the data.
 
 ## Haloscope operation
-
-
-
-[[_TOC_]]
-
-## [How-to](How-to)
-Standard procedures for several useful things, like getting cleanroom and lab access or setting up Python on your laptop.
-
-## [Simulations](Simulations)
-All the simulations tools that we use, from analytical calculations to finite element softwares like Sonnet.
-
-## Circuit design
-Description of how to design a superconducting circuit.
-
-## Sample holder
-Details on our sample holders and PCB.
-
-## [Fabrication](Fabrication)
-From how to enter the cleanroom to fabrication recipes.
+How to run the experiment.
