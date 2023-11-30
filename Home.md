@@ -5,19 +5,28 @@ In case you are searching for information on Axions and Dark Matter you will fin
 
 The wiki does not have a precise order, you can search for what you need, but in case you really want to go through it here is a reasonable order.
 
-## Table of contents
+#### Table of contents
 
 1. [About Open Haloscope](About Open Haloscope)
 
-[Axions and where to find them](Axions and where to find them)
+2. [Axions and where to find them](Axions and where to find them)
 
-[Building instructions](Building instructions)
+3. [Building instructions](Building instructions)
 
-[Data analysis](Data analysis)
+4. [Data analysis](Data analysis)
 
-[Haloscope operation] (Haloscope operation)
+5. [Haloscope operation] (Haloscope operation)
 
-[Improvements and perspectives](Improvements and perspectives)
+6. [Improvements and perspectives](Improvements and perspectives)
 
+## About Open Haloscope
 
+## Axions and where to find them
 
+## Building instructions
+
+## Data analysis
+
+## Data analysis
+
+## Haloscope operation
