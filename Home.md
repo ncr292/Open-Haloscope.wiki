@@ -15,7 +15,7 @@ The wiki does not have a precise order, you can search for what you need, but in
 
 4. [Data analysis](Data analysis)
 
-5.[Haloscope operation](Haloscope operation)
+5. [Haloscope operation] (Haloscope operation)
 
 6. [Improvements and perspectives](Improvements and perspectives)
 
