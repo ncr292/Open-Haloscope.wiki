@@ -7,7 +7,7 @@ The wiki does not have a precise order, you can search for what you need, but in
 
 ## Table of contents
 
-[About Open Haloscope](diocane)
+1. [About Open Haloscope](diocane)
 
 2. [Axions and where to find them](Axions and where to find them)
 
