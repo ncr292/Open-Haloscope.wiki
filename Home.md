@@ -7,9 +7,7 @@ The wiki does not have a precise order, you can search for what you need, but in
 
 #### Table of contents
 
-[[_TOC_]]
-
-1. [About Open Haloscope](About Open Haloscope)
+1. [About Open Haloscope](paragraph)
 
 2. [Axions and where to find them](Axions and where to find them)
 
