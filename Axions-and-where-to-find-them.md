@@ -22,4 +22,5 @@ Here are some of them.
 
 **Nuclear spin precession** experiments are a category of experiments that leverage the interaction between axions and the spins of atomic nuclei. The basic idea is to use a strong magnetic field to induce precession (rotation) of nuclear spins, and if axions exist, they could influence this precession in a detectable manner.
 
+Even with this plethora of experimental ideas, nobody has ever detected the presence of axions yet.
 We've been unlucky up to now, but everybody is still very positive which is great!
