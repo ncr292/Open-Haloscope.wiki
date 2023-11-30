@@ -5,8 +5,6 @@ In case you are searching for information on Axions and Dark Matter you will fin
 
 The wiki does not have a precise order, you can search for what you need, but in case you really want to go through it here is a reasonable order.
 
-#### Table of contents
-
 1. [About Open Haloscope](#About-Open-Haloscope)
 
 2. [Axions and where to find them](#Axions-and-where-to-find-them)
