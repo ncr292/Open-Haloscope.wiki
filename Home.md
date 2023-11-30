@@ -9,15 +9,15 @@ The wiki does not have a precise order, you can search for what you need, but in
 
 1. [About Open Haloscope](diocane)
 
-2. [Axions and where to find them](Axions and where to find them)
+[Axions and where to find them](Axions and where to find them)
 
-3. [Building instructions](Building instructions)
+[Building instructions](Building instructions)
 
-4. [Data analysis](Data analysis)
+[Data analysis](Data analysis)
 
-5. [Haloscope operation] (Haloscope operation)
+[Haloscope operation] (Haloscope operation)
 
-6. [Improvements and perspectives](Improvements and perspectives)
+[Improvements and perspectives](Improvements and perspectives)
 
 
 
