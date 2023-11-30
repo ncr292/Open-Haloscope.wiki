@@ -30,3 +30,22 @@ The wiki does not have a precise order, you can search for what you need, but in
 ## Data analysis
 
 ## Haloscope operation
+
+
+
+[[_TOC_]]
+
+## [How-to](How-to)
+Standard procedures for several useful things, like getting cleanroom and lab access or setting up Python on your laptop.
+
+## [Simulations](Simulations)
+All the simulations tools that we use, from analytical calculations to finite element softwares like Sonnet.
+
+## Circuit design
+Description of how to design a superconducting circuit.
+
+## Sample holder
+Details on our sample holders and PCB.
+
+## [Fabrication](Fabrication)
+From how to enter the cleanroom to fabrication recipes.
