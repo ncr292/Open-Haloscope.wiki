@@ -7,17 +7,17 @@ The wiki does not have a precise order, you can search for what you need, but in
 
 [[_TOC_]]
 
-##[About Open Haloscope](About Open Haloscope)
+## [About Open Haloscope](About Open Haloscope)
 
-##[Axions and where to find them](Axions and where to find them)
+## [Axions and where to find them](Axions and where to find them)
 
-##[Building instructions](Building instructions)
+## [Building instructions](Building instructions)
 
-##[Data analysis](Data analysis)
+## [Data analysis](Data analysis)
 
-##[Haloscope operation](Haloscope operation)
+## [Haloscope operation](Haloscope operation)
 
-##[Improvements and perspectives](Improvements and perspectives)
+## [Improvements and perspectives](Improvements and perspectives)
 
 
 
