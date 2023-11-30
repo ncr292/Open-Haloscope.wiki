@@ -12,9 +12,14 @@ As of now, axions had not been directly detected, and their existence remains a 
 
 ## Axion searches
 There are several experimental techniques out there that scientists are using or want to use to search for axions.
+Here are some of them.
+
 **Haloscopes** are experiments that use resonant cavities to search for the conversion of axions into detectable photons in the presence of a strong magnetic field. The resonant cavity enhances the conversion process, and sensitive detectors are used to capture the resulting signals. These are the most sensitive experiments out there, but each of them can only probe a very narrow range of axion masses.
+
 **Light Shining Through a Wall** experiments involve sending a laser beam towards a wall and through a strong magnetic field. If axions are present and convert into photons in the magnetic field, some of the laser light may be converted into detectable signals on the other side of the wall. How cool is that?
+
 **Fifth force experiments** aim to detect the presence of axions through their hypothetical interactions with normal matter, leading to a fifth force. By carefully measuring forces at short distances, scientists can search for deviations from known forces that could indicate the influence of axions. Example: Certain torsion balance experiments are designed to investigate potential fifth forces, including those associated with axions.
+
 **Nuclear spin precession** experiments are a category of experiments that leverage the interaction between axions and the spins of atomic nuclei. The basic idea is to use a strong magnetic field to induce precession (rotation) of nuclear spins, and if axions exist, they could influence this precession in a detectable manner.
 
 We've been unlucky up to now, but everybody is still very positive which is great!
